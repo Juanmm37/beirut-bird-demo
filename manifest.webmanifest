@@ -1,0 +1,16 @@
+{
+  "name": "Beirut Bird – Station Training",
+  "short_name": "Beirut Bird",
+  "description": "Step-by-step station training for the Beirut Bird kitchen.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#FDF6EE",
+  "theme_color": "#C74603",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
